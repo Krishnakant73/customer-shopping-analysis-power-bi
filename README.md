@@ -68,24 +68,47 @@
 
 ---
 
-# 📂 Repository Structure
-customer-shopping-analysis/
-│
-├── notebook/
-│ └── data_cleaning.ipynb
-│
-├── sql/
-│ └── business_queries.sql
-│
-├── dashboard/
-│ └── customer_dashboard.pbix
-│
-├── report/
-│ └── project_report.pdf
-│
-├── dashboard.png
-└── README.md
+# 📂 Repository Structure      
 
+                              
+               ┌─────────────────────────┐
+               │        NOTEBOOK         │
+               │ data_cleaning.ipynb     │
+               │ Python Data Preparation │
+               └──────────────┬──────────┘
+                              │
+                              ▼
+                              
+               ┌─────────────────────────┐
+               │           SQL           │
+               │ business_queries.sql    │
+               │ Business Analysis       │
+               │ Revenue & Segmentation  │
+               └──────────────┬──────────┘
+                              │
+                              ▼
+                              
+               ┌─────────────────────────┐
+               │        DASHBOARD        │
+               │ customer_dashboard.pbix │
+               │ Power BI Visualizations │
+               └──────────────┬──────────┘
+                              │
+                              ▼
+                              
+               ┌─────────────────────────┐
+               │          REPORT         │
+               │ project_report.pdf      │
+               │ Detailed Analysis       │
+               └──────────────┬──────────┘
+                              │
+                              ▼
+                              
+               ┌─────────────────────────┐
+               │     PROJECT ASSETS      │
+               │ dashboard.png           │
+               │ README.md               │
+               └─────────────────────────┘
 
 ---
 
